@@ -10595,6 +10595,312 @@
       }
     ]
   },
+  "Marco Kohlbrugge": {
+    "singles": [
+      {
+        "date": "8-2-2025",
+        "rating": 5.2791,
+        "won": true
+      },
+      {
+        "date": "5-4-2025",
+        "rating": 5.2337,
+        "won": true
+      },
+      {
+        "date": "12-4-2025",
+        "rating": 5.2075,
+        "won": true
+      },
+      {
+        "date": "19-4-2025",
+        "rating": 5.1231,
+        "won": true
+      },
+      {
+        "date": "12-4-2026",
+        "rating": 5.0966,
+        "won": true
+      },
+      {
+        "date": "19-4-2026",
+        "rating": 5.0878,
+        "won": true
+      },
+      {
+        "date": "17-5-2026",
+        "rating": 4.9329,
+        "won": true
+      },
+      {
+        "date": "31-5-2026",
+        "rating": 4.9028,
+        "won": true
+      },
+      {
+        "date": "16-6-2026",
+        "rating": 4.8889,
+        "won": true
+      },
+      {
+        "date": "18-6-2026",
+        "rating": 4.7258,
+        "won": true
+      },
+      {
+        "date": "21-6-2026",
+        "rating": 4.6545,
+        "won": false
+      },
+      {
+        "date": "1-7-2026",
+        "rating": 4.7833,
+        "won": false
+      },
+      {
+        "date": "3-7-2026",
+        "rating": 4.839,
+        "won": false
+      },
+      {
+        "date": "6-7-2026",
+        "rating": 4.9163,
+        "won": true
+      },
+      {
+        "date": "8-7-2026",
+        "rating": 4.7658,
+        "won": false
+      },
+      {
+        "date": "21-7-2026",
+        "rating": 4.8302,
+        "won": true
+      },
+      {
+        "date": "24-7-2026",
+        "rating": 4.7008,
+        "won": true
+      },
+      {
+        "date": "25-7-2026",
+        "rating": 4.5682,
+        "won": false
+      },
+      {
+        "date": "28-7-2026",
+        "rating": 4.6365,
+        "won": true
+      },
+      {
+        "date": "29-7-2026",
+        "rating": 4.5809,
+        "won": false
+      },
+      {
+        "date": "4-8-2026",
+        "rating": 4.6579,
+        "won": false
+      },
+      {
+        "date": "12-8-2026",
+        "rating": 4.8125,
+        "won": true
+      },
+      {
+        "date": "14-8-2026",
+        "rating": 4.6668,
+        "won": false
+      }
+    ],
+    "doubles": [
+      {
+        "date": "24-12-2024",
+        "rating": 5.0961,
+        "won": false
+      },
+      {
+        "date": "8-2-2025",
+        "rating": 5.2944,
+        "won": true
+      },
+      {
+        "date": "5-4-2025",
+        "rating": 5.197,
+        "won": true
+      },
+      {
+        "date": "12-4-2025",
+        "rating": 5.0991,
+        "won": true
+      },
+      {
+        "date": "19-4-2025",
+        "rating": 4.903,
+        "won": true
+      },
+      {
+        "date": "4-4-2026",
+        "rating": 4.7668,
+        "won": true
+      },
+      {
+        "date": "6-4-2026",
+        "rating": 4.5936,
+        "won": false
+      },
+      {
+        "date": "6-4-2026",
+        "rating": 4.681,
+        "won": true
+      },
+      {
+        "date": "12-4-2026",
+        "rating": 4.6631,
+        "won": true
+      },
+      {
+        "date": "12-4-2026",
+        "rating": 4.6918,
+        "won": true
+      },
+      {
+        "date": "19-4-2026",
+        "rating": 4.4579,
+        "won": false
+      },
+      {
+        "date": "19-4-2026",
+        "rating": 4.6383,
+        "won": true
+      },
+      {
+        "date": "10-5-2026",
+        "rating": 4.5784,
+        "won": false
+      },
+      {
+        "date": "10-5-2026",
+        "rating": 4.623,
+        "won": true
+      },
+      {
+        "date": "17-5-2026",
+        "rating": 4.5662,
+        "won": false
+      },
+      {
+        "date": "17-5-2026",
+        "rating": 4.6094,
+        "won": true
+      },
+      {
+        "date": "25-5-2026",
+        "rating": 4.9542,
+        "won": true
+      },
+      {
+        "date": "25-5-2026",
+        "rating": 4.8075,
+        "won": false
+      },
+      {
+        "date": "31-5-2026",
+        "rating": 4.8429,
+        "won": true
+      },
+      {
+        "date": "13-6-2026",
+        "rating": 4.8012,
+        "won": true
+      },
+      {
+        "date": "14-6-2026",
+        "rating": 4.621,
+        "won": false
+      },
+      {
+        "date": "18-6-2026",
+        "rating": 4.6999,
+        "won": true
+      },
+      {
+        "date": "19-6-2026",
+        "rating": 4.6188,
+        "won": true
+      },
+      {
+        "date": "20-6-2026",
+        "rating": 4.5912,
+        "won": true
+      },
+      {
+        "date": "21-6-2026",
+        "rating": 4.4797,
+        "won": true
+      },
+      {
+        "date": "30-6-2026",
+        "rating": 4.3361,
+        "won": false
+      },
+      {
+        "date": "3-7-2026",
+        "rating": 4.4603,
+        "won": false
+      },
+      {
+        "date": "4-7-2026",
+        "rating": 4.6445,
+        "won": true
+      },
+      {
+        "date": "4-7-2026",
+        "rating": 4.5991,
+        "won": false
+      },
+      {
+        "date": "5-7-2026",
+        "rating": 4.4996,
+        "won": false
+      },
+      {
+        "date": "7-7-2026",
+        "rating": 4.5551,
+        "won": false
+      },
+      {
+        "date": "14-7-2026",
+        "rating": 4.6642,
+        "won": false
+      },
+      {
+        "date": "23-7-2026",
+        "rating": 4.748,
+        "won": true
+      },
+      {
+        "date": "24-7-2026",
+        "rating": 4.5681,
+        "won": false
+      },
+      {
+        "date": "30-7-2026",
+        "rating": 4.6001,
+        "won": false
+      },
+      {
+        "date": "5-8-2026",
+        "rating": 4.7448,
+        "won": false
+      },
+      {
+        "date": "5-9-2026",
+        "rating": 4.8369,
+        "won": false
+      }
+    ]
+  },
   "Marianne Niessen": {
     "singles": [
       {
