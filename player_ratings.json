@@ -953,7 +953,7 @@
     "DD1|Ronde 4": 5.7587,
     "Finale|": 4.9419,
     "GD1|Ronde 4": 5.7703,
-    "Ronde 2|Ronde 2": 6.9093,
+    "Ronde 2|Ronde 2": 5.6745,
     "Ronde 1|Ronde 1": 6.2095
   },
   "Tess Pieters": {
@@ -1169,8 +1169,7 @@
     "Ronde 2|Ronde 2": 5.3105
   },
   "Henrieke de Vries": {
-    "Ronde 3|Ronde 3": 5.17,
-    "Finale|": 5.4428
+    "Ronde 3|Ronde 3": 5.17
   },
   "Joy van Wijk": {
     "Ronde 3|Ronde 3": 5.4259
@@ -1208,8 +1207,7 @@
     "Ronde 1|Ronde 1": 7.8541
   },
   "Johan Van der Velde": {
-    "Ronde 3|Ronde 3": 5.6455,
-    "Finale|": 5.659
+    "Ronde 3|Ronde 3": 5.6455
   },
   "Jill Hom": {
     "DD2|Ronde 6": 5.801
@@ -1238,18 +1236,7 @@
     "DD1|Ronde 5": 5.6941,
     "DD2|Ronde 4": 5.6334,
     "DD2|Ronde 2": 5.4619,
-    "DD1|Ronde 1": 5.3793,
-    "Finale|": 5.0596,
-    "Ronde 1|Ronde 1": 5.9453,
-    "Ronde 2|Ronde 2": 5.2374,
-    "DE3|Ronde 5": 5.998,
-    "DE1|Ronde 4": 5.9797,
-    "DE3|Ronde 3": 5.8774,
-    "DE3|Ronde 2": 5.8854,
-    "DE2|Ronde 1": 5.7681,
-    "Halve finale|": 5.2866,
-    "Kwartfinale|": 5.2905,
-    "Ronde 3|Ronde 3": 5.4653
+    "DD1|Ronde 1": 5.3793
   },
   "Tessa Breeuwsma": {
     "DD1|Ronde 5": 4.9539,
@@ -1268,13 +1255,11 @@
   "Miriam Afman": {
     "DD1|Ronde 4": 4.1303,
     "DE1|Ronde 1": 4.6206,
-    "DD1|Ronde 1": 4.3728,
-    "DE1|Ronde 4": 4.533
+    "DD1|Ronde 1": 4.3728
   },
   "Tamara Janson": {
     "DD1|Ronde 4": 4.1532,
     "DD1|Ronde 1": 4.2037,
-    "DE2|Ronde 1": 5.6059,
     "DE4|Ronde 4": 5.4886
   },
   "Linde Gietema": {
@@ -1845,8 +1830,7 @@
     "HD1|Ronde 2": 5.6657,
     "HE1|Ronde 2": 6.8823,
     "GD1|Ronde 5": 5.595,
-    "GD1|Ronde 2": 5.549,
-    "Kwartfinale|": 5.282
+    "GD1|Ronde 2": 5.549
   },
   "Onno Dijkveld Stol": {
     "HD1|Ronde 5": 6.4927,
@@ -2313,7 +2297,6 @@
     "GD1|Ronde 4": 4.1077,
     "DE1|Ronde 3": 5.7593,
     "GD1|Ronde 3": 4.2728,
-    "Ronde 3|Ronde 3": 4.3001,
     "GD2|Ronde 6": 4.1537,
     "DD1|Ronde 6": 4.1011
   },
@@ -2410,7 +2393,6 @@
     "Ronde 3|Ronde 3": 4.3594,
     "DE4|Ronde 2": 4.9442,
     "Ronde 2|Ronde 2": 3.9629,
-    "Halve finale|": 3.4277,
     "DD2|Ronde 2": 4.5203
   },
   "Jildou Anna Boersma": {
@@ -3022,7 +3004,6 @@
     "GD2|Ronde 6": 6.674,
     "DD1|Ronde 6": 6.8698,
     "GD1|Ronde 4": 6.862,
-    "Finale|": 5.5673,
     "DD1|Ronde 7": 6.7561,
     "DD1|Ronde 4": 6.8493
   },
@@ -3188,8 +3169,7 @@
     "Ronde 3|Ronde 3": 5.9076
   },
   "Sjoerdtje Helder-de Boer": {
-    "Ronde 3|Ronde 3": 5.2327,
-    "Ronde 1|Ronde 1": 6.0142
+    "Ronde 3|Ronde 3": 5.2327
   },
   "Bas Leenman": {
     "Ronde 2|Ronde 2": 5.4351,
@@ -3855,8 +3835,7 @@
     "DD1|Ronde 1": 2.8784
   },
   "Ruth Van der Walle": {
-    "DD2|Ronde 1": 4.4642,
-    "Ronde 2|Ronde 2": 4.2091
+    "DD2|Ronde 1": 4.4642
   },
   "Arjan Kuis": {
     "HE1|Ronde 3": 6.7143,
@@ -4080,8 +4059,7 @@
     "Verliezersronde halve finale|": 4.9307
   },
   "Daan Kegelaar": {
-    "Kwartfinale|": 4.9239,
-    "Ronde 2|Ronde 2": 4.7362
+    "Kwartfinale|": 4.9239
   },
   "Jelmer de Visser": {
     "Kwartfinale|": 5.7588
@@ -4099,8 +4077,7 @@
   },
   "Kjell Mul": {
     "Ronde 1|Ronde 1": 5.874,
-    "Ronde 2|Ronde 2": 5.805,
-    "Halve finale|": 5.5851
+    "Ronde 2|Ronde 2": 5.805
   },
   "Thom Luning": {
     "Ronde van 32|Ronde van 32": 8.8528,
@@ -5058,14 +5035,11 @@
   "Chaja Joosten-Asscher": {
     "DE2|Ronde 6": 5.4229,
     "DD1|Ronde 6": 4.1454,
-    "DD2|Ronde 3": 3.7636,
-    "DE3|Ronde 3": 5.5903
+    "DD2|Ronde 3": 3.7636
   },
   "Johanneke Terpstra": {
     "DD2|Ronde 5": 6.2176,
     "DD2|Ronde 2": 5.645,
-    "DE3|Ronde 5": 7.8257,
-    "DE3|Ronde 2": 7.8116,
     "Ronde 2|Ronde 2": 5.865
   },
   "Lex van der Land": {
@@ -5159,20 +5133,6 @@
   "Andrea Gietema": {
     "Ronde 1|Ronde 1": 3.9871
   },
-  "Imme van der Velde": {
-    "Finale|": 5.0448,
-    "Halve finale|": 5.2718,
-    "Ronde 2|Ronde 2": 5.2226,
-    "Kwartfinale|": 5.2757,
-    "Ronde 3|Ronde 3": 5.4505,
-    "Ronde van 32|Ronde van 32": 6.8544
-  },
-  "Marieke Zijlstra": {
-    "Kwartfinale|": 6.7067
-  },
-  "Milan Grotenboer": {
-    "Ronde 3|Ronde 3": 6.0626
-  },
   "Suzanne Bos": {
     "Ronde 3|Ronde 3": 7.8645
   },
@@ -5190,6 +5150,9 @@
   },
   "Karlijn Bijma": {
     "Ronde 1|Ronde 1": 8.9923
+  },
+  "Imme van der Velde": {
+    "Ronde van 32|Ronde van 32": 6.8544
   },
   "Hessel Lesterhuis": {
     "HE1|Ronde 3": 6.4983,
