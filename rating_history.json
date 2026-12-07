@@ -16731,6 +16731,277 @@
       }
     ]
   },
+  "Sam Chin": {
+    "singles": [
+      {
+        "date": "29-11-2024",
+        "rating": 5.883,
+        "won": false
+      },
+      {
+        "date": "7-12-2024",
+        "rating": 5.9393,
+        "won": true
+      },
+      {
+        "date": "6-3-2025",
+        "rating": 5.0,
+        "won": true
+      },
+      {
+        "date": "8-3-2025",
+        "rating": 4.9761,
+        "won": true
+      },
+      {
+        "date": "9-3-2025",
+        "rating": 4.9537,
+        "won": false
+      },
+      {
+        "date": "13-4-2025",
+        "rating": 5.1798,
+        "won": false
+      },
+      {
+        "date": "21-4-2025",
+        "rating": 5.4227,
+        "won": true
+      },
+      {
+        "date": "1-6-2025",
+        "rating": 5.3114,
+        "won": false
+      },
+      {
+        "date": "3-6-2025",
+        "rating": 5.6204,
+        "won": false
+      },
+      {
+        "date": "3-6-2025",
+        "rating": 5.4148,
+        "won": false
+      },
+      {
+        "date": "4-6-2025",
+        "rating": 5.8183,
+        "won": false
+      },
+      {
+        "date": "5-6-2025",
+        "rating": 5.8705,
+        "won": true
+      },
+      {
+        "date": "6-6-2025",
+        "rating": 5.8199,
+        "won": true
+      },
+      {
+        "date": "7-6-2025",
+        "rating": 5.7201,
+        "won": false
+      },
+      {
+        "date": "19-6-2025",
+        "rating": 5.7557,
+        "won": false
+      },
+      {
+        "date": "20-6-2025",
+        "rating": 5.9619,
+        "won": false
+      },
+      {
+        "date": "30-6-2025",
+        "rating": 6.0818,
+        "won": true
+      },
+      {
+        "date": "2-7-2025",
+        "rating": 5.9779,
+        "won": false
+      },
+      {
+        "date": "28-11-2025",
+        "rating": 6.0126,
+        "won": false
+      },
+      {
+        "date": "6-4-2026",
+        "rating": 6.2001,
+        "won": true
+      },
+      {
+        "date": "12-4-2026",
+        "rating": 6.0022,
+        "won": false
+      },
+      {
+        "date": "10-5-2026",
+        "rating": 6.041,
+        "won": false
+      },
+      {
+        "date": "17-5-2026",
+        "rating": 6.0831,
+        "won": false
+      },
+      {
+        "date": "31-5-2026",
+        "rating": 6.1132,
+        "won": false
+      },
+      {
+        "date": "3-6-2026",
+        "rating": 6.1877,
+        "won": true
+      },
+      {
+        "date": "5-6-2026",
+        "rating": 6.1306,
+        "won": false
+      },
+      {
+        "date": "1-7-2026",
+        "rating": 6.3825,
+        "won": true
+      },
+      {
+        "date": "3-7-2026",
+        "rating": 6.258,
+        "won": true
+      },
+      {
+        "date": "4-7-2026",
+        "rating": 6.1919,
+        "won": true
+      },
+      {
+        "date": "5-7-2026",
+        "rating": 6.1395,
+        "won": true
+      },
+      {
+        "date": "27-7-2026",
+        "rating": 6.0171,
+        "won": false
+      }
+    ],
+    "doubles": [
+      {
+        "date": "6-4-2025",
+        "rating": 5.0,
+        "won": false
+      },
+      {
+        "date": "13-4-2025",
+        "rating": 5.0077,
+        "won": true
+      },
+      {
+        "date": "21-4-2025",
+        "rating": 5.2557,
+        "won": true
+      },
+      {
+        "date": "11-5-2025",
+        "rating": 4.9196,
+        "won": false
+      },
+      {
+        "date": "25-5-2025",
+        "rating": 5.0121,
+        "won": false
+      },
+      {
+        "date": "1-6-2025",
+        "rating": 5.2237,
+        "won": false
+      },
+      {
+        "date": "28-12-2025",
+        "rating": 5.4434,
+        "won": true
+      },
+      {
+        "date": "29-12-2025",
+        "rating": 5.1623,
+        "won": true
+      },
+      {
+        "date": "29-12-2025",
+        "rating": 5.314,
+        "won": true
+      },
+      {
+        "date": "30-12-2025",
+        "rating": 4.96,
+        "won": false
+      },
+      {
+        "date": "6-4-2026",
+        "rating": 4.8923,
+        "won": false
+      },
+      {
+        "date": "6-4-2026",
+        "rating": 5.0808,
+        "won": true
+      },
+      {
+        "date": "12-4-2026",
+        "rating": 5.0461,
+        "won": false
+      },
+      {
+        "date": "12-4-2026",
+        "rating": 5.0305,
+        "won": false
+      },
+      {
+        "date": "10-5-2026",
+        "rating": 5.1282,
+        "won": false
+      },
+      {
+        "date": "17-5-2026",
+        "rating": 5.2284,
+        "won": false
+      },
+      {
+        "date": "31-5-2026",
+        "rating": 5.0355,
+        "won": false
+      },
+      {
+        "date": "31-5-2026",
+        "rating": 5.2716,
+        "won": true
+      },
+      {
+        "date": "30-6-2026",
+        "rating": 5.1391,
+        "won": true
+      },
+      {
+        "date": "3-7-2026",
+        "rating": 5.0392,
+        "won": true
+      },
+      {
+        "date": "4-7-2026",
+        "rating": 4.924,
+        "won": true
+      },
+      {
+        "date": "5-7-2026",
+        "rating": 4.774,
+        "won": false
+      }
+    ]
+  },
   "Sander van de Water": {
     "singles": [
       {
