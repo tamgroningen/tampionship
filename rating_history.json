@@ -3543,6 +3543,607 @@
       }
     ]
   },
+  "Darren Smit": {
+    "singles": [
+      {
+        "date": "30-11-2024",
+        "rating": 3.3653,
+        "won": true
+      },
+      {
+        "date": "7-12-2024",
+        "rating": 3.3202,
+        "won": false
+      },
+      {
+        "date": "29-3-2025",
+        "rating": 3.4165,
+        "won": true
+      },
+      {
+        "date": "30-3-2025",
+        "rating": 3.4069,
+        "won": false
+      },
+      {
+        "date": "5-4-2025",
+        "rating": 3.457,
+        "won": false
+      },
+      {
+        "date": "6-4-2025",
+        "rating": 3.4911,
+        "won": true
+      },
+      {
+        "date": "13-4-2025",
+        "rating": 3.4329,
+        "won": true
+      },
+      {
+        "date": "19-4-2025",
+        "rating": 3.3463,
+        "won": false
+      },
+      {
+        "date": "21-4-2025",
+        "rating": 3.3615,
+        "won": true
+      },
+      {
+        "date": "10-5-2025",
+        "rating": 3.335,
+        "won": true
+      },
+      {
+        "date": "11-5-2025",
+        "rating": 3.3108,
+        "won": true
+      },
+      {
+        "date": "17-5-2025",
+        "rating": 3.1038,
+        "won": true
+      },
+      {
+        "date": "18-5-2025",
+        "rating": 3.0415,
+        "won": true
+      },
+      {
+        "date": "24-5-2025",
+        "rating": 2.9714,
+        "won": false
+      },
+      {
+        "date": "25-5-2025",
+        "rating": 3.1029,
+        "won": false
+      },
+      {
+        "date": "31-5-2025",
+        "rating": 3.2791,
+        "won": false
+      },
+      {
+        "date": "30-6-2025",
+        "rating": 3.4103,
+        "won": false
+      },
+      {
+        "date": "2-7-2025",
+        "rating": 3.4806,
+        "won": false
+      },
+      {
+        "date": "8-7-2025",
+        "rating": 3.5173,
+        "won": true
+      },
+      {
+        "date": "9-7-2025",
+        "rating": 3.3534,
+        "won": true
+      },
+      {
+        "date": "9-7-2025",
+        "rating": 3.2851,
+        "won": false
+      },
+      {
+        "date": "12-7-2025",
+        "rating": 3.34,
+        "won": false
+      },
+      {
+        "date": "30-7-2025",
+        "rating": 3.4354,
+        "won": false
+      },
+      {
+        "date": "2-8-2025",
+        "rating": 3.4393,
+        "won": false
+      },
+      {
+        "date": "20-8-2025",
+        "rating": 3.5845,
+        "won": false
+      },
+      {
+        "date": "27-8-2025",
+        "rating": 3.4199,
+        "won": true
+      },
+      {
+        "date": "27-8-2025",
+        "rating": 3.6817,
+        "won": true
+      },
+      {
+        "date": "28-8-2025",
+        "rating": 3.3326,
+        "won": false
+      },
+      {
+        "date": "28-8-2025",
+        "rating": 3.3879,
+        "won": true
+      },
+      {
+        "date": "30-8-2025",
+        "rating": 3.3362,
+        "won": true
+      },
+      {
+        "date": "31-8-2025",
+        "rating": 3.2716,
+        "won": true
+      },
+      {
+        "date": "13-9-2025",
+        "rating": 3.1319,
+        "won": false
+      },
+      {
+        "date": "20-9-2025",
+        "rating": 3.1707,
+        "won": true
+      },
+      {
+        "date": "27-9-2025",
+        "rating": 3.1436,
+        "won": true
+      },
+      {
+        "date": "25-10-2025",
+        "rating": 3.2733,
+        "won": true
+      },
+      {
+        "date": "6-4-2026",
+        "rating": 3.1907,
+        "won": true
+      },
+      {
+        "date": "11-4-2026",
+        "rating": 3.2468,
+        "won": true
+      },
+      {
+        "date": "12-4-2026",
+        "rating": 3.1566,
+        "won": true
+      },
+      {
+        "date": "18-4-2026",
+        "rating": 3.0264,
+        "won": false
+      },
+      {
+        "date": "19-4-2026",
+        "rating": 3.2797,
+        "won": true
+      },
+      {
+        "date": "23-5-2026",
+        "rating": 3.1949,
+        "won": false
+      },
+      {
+        "date": "25-5-2026",
+        "rating": 3.2554,
+        "won": true
+      },
+      {
+        "date": "7-6-2026",
+        "rating": 3.243,
+        "won": false
+      },
+      {
+        "date": "12-6-2026",
+        "rating": 3.3687,
+        "won": false
+      },
+      {
+        "date": "14-6-2026",
+        "rating": 3.5006,
+        "won": true
+      },
+      {
+        "date": "14-6-2026",
+        "rating": 3.4548,
+        "won": false
+      },
+      {
+        "date": "17-6-2026",
+        "rating": 3.3413,
+        "won": false
+      },
+      {
+        "date": "1-7-2026",
+        "rating": 3.3444,
+        "won": false
+      },
+      {
+        "date": "29-7-2026",
+        "rating": 3.3626,
+        "won": true
+      },
+      {
+        "date": "29-7-2026",
+        "rating": 3.3554,
+        "won": false
+      },
+      {
+        "date": "31-7-2026",
+        "rating": 3.2782,
+        "won": false
+      },
+      {
+        "date": "5-8-2026",
+        "rating": 3.3586,
+        "won": false
+      },
+      {
+        "date": "17-8-2026",
+        "rating": 3.4665,
+        "won": false
+      },
+      {
+        "date": "21-8-2026",
+        "rating": 3.4771,
+        "won": true
+      },
+      {
+        "date": "26-8-2026",
+        "rating": 3.2559,
+        "won": true
+      },
+      {
+        "date": "27-8-2026",
+        "rating": 3.1111,
+        "won": false
+      }
+    ],
+    "doubles": [
+      {
+        "date": "29-11-2024",
+        "rating": 4.1598,
+        "won": true
+      },
+      {
+        "date": "30-11-2024",
+        "rating": 4.1242,
+        "won": true
+      },
+      {
+        "date": "6-12-2024",
+        "rating": 3.9674,
+        "won": true
+      },
+      {
+        "date": "8-12-2024",
+        "rating": 3.8806,
+        "won": false
+      },
+      {
+        "date": "27-12-2024",
+        "rating": 3.9152,
+        "won": true
+      },
+      {
+        "date": "27-12-2024",
+        "rating": 3.9669,
+        "won": true
+      },
+      {
+        "date": "28-12-2024",
+        "rating": 3.6544,
+        "won": false
+      },
+      {
+        "date": "29-12-2024",
+        "rating": 3.6339,
+        "won": false
+      },
+      {
+        "date": "29-12-2024",
+        "rating": 3.7975,
+        "won": true
+      },
+      {
+        "date": "30-12-2024",
+        "rating": 3.6082,
+        "won": false
+      },
+      {
+        "date": "30-12-2024",
+        "rating": 3.7928,
+        "won": true
+      },
+      {
+        "date": "30-12-2024",
+        "rating": 3.8415,
+        "won": true
+      },
+      {
+        "date": "30-3-2025",
+        "rating": 3.7899,
+        "won": false
+      },
+      {
+        "date": "5-4-2025",
+        "rating": 3.9364,
+        "won": false
+      },
+      {
+        "date": "6-4-2025",
+        "rating": 3.9712,
+        "won": true
+      },
+      {
+        "date": "12-4-2025",
+        "rating": 3.8091,
+        "won": true
+      },
+      {
+        "date": "13-4-2025",
+        "rating": 3.6035,
+        "won": true
+      },
+      {
+        "date": "19-4-2025",
+        "rating": 3.5709,
+        "won": false
+      },
+      {
+        "date": "21-4-2025",
+        "rating": 3.58,
+        "won": false
+      },
+      {
+        "date": "10-5-2025",
+        "rating": 3.7905,
+        "won": true
+      },
+      {
+        "date": "18-5-2025",
+        "rating": 3.5869,
+        "won": true
+      },
+      {
+        "date": "24-5-2025",
+        "rating": 3.4013,
+        "won": false
+      },
+      {
+        "date": "31-5-2025",
+        "rating": 3.4302,
+        "won": false
+      },
+      {
+        "date": "6-6-2025",
+        "rating": 3.6211,
+        "won": true
+      },
+      {
+        "date": "7-6-2025",
+        "rating": 3.4606,
+        "won": true
+      },
+      {
+        "date": "9-6-2025",
+        "rating": 3.3989,
+        "won": true
+      },
+      {
+        "date": "20-6-2025",
+        "rating": 3.226,
+        "won": true
+      },
+      {
+        "date": "21-6-2025",
+        "rating": 3.1855,
+        "won": false
+      },
+      {
+        "date": "5-7-2025",
+        "rating": 3.1914,
+        "won": false
+      },
+      {
+        "date": "5-7-2025",
+        "rating": 3.251,
+        "won": true
+      },
+      {
+        "date": "10-7-2025",
+        "rating": 3.2801,
+        "won": true
+      },
+      {
+        "date": "12-7-2025",
+        "rating": 3.2008,
+        "won": false
+      },
+      {
+        "date": "4-8-2025",
+        "rating": 3.3907,
+        "won": true
+      },
+      {
+        "date": "5-8-2025",
+        "rating": 3.3537,
+        "won": true
+      },
+      {
+        "date": "6-8-2025",
+        "rating": 3.2516,
+        "won": false
+      },
+      {
+        "date": "13-9-2025",
+        "rating": 3.2594,
+        "won": false
+      },
+      {
+        "date": "20-9-2025",
+        "rating": 3.3298,
+        "won": true
+      },
+      {
+        "date": "27-9-2025",
+        "rating": 3.2779,
+        "won": true
+      },
+      {
+        "date": "11-10-2025",
+        "rating": 3.2774,
+        "won": true
+      },
+      {
+        "date": "25-10-2025",
+        "rating": 3.4694,
+        "won": false
+      },
+      {
+        "date": "28-12-2025",
+        "rating": 3.4564,
+        "won": false
+      },
+      {
+        "date": "28-12-2025",
+        "rating": 3.5207,
+        "won": true
+      },
+      {
+        "date": "28-12-2025",
+        "rating": 3.6959,
+        "won": true
+      },
+      {
+        "date": "29-12-2025",
+        "rating": 3.501,
+        "won": true
+      },
+      {
+        "date": "30-12-2025",
+        "rating": 3.4835,
+        "won": true
+      },
+      {
+        "date": "6-4-2026",
+        "rating": 3.3669,
+        "won": true
+      },
+      {
+        "date": "11-4-2026",
+        "rating": 3.1409,
+        "won": true
+      },
+      {
+        "date": "12-4-2026",
+        "rating": 3.2837,
+        "won": true
+      },
+      {
+        "date": "19-4-2026",
+        "rating": 3.2514,
+        "won": true
+      },
+      {
+        "date": "25-5-2026",
+        "rating": 3.0853,
+        "won": false
+      },
+      {
+        "date": "7-6-2026",
+        "rating": 3.3089,
+        "won": true
+      },
+      {
+        "date": "28-6-2026",
+        "rating": 3.3062,
+        "won": false
+      },
+      {
+        "date": "4-7-2026",
+        "rating": 3.4147,
+        "won": true
+      },
+      {
+        "date": "5-7-2026",
+        "rating": 3.1901,
+        "won": false
+      },
+      {
+        "date": "5-7-2026",
+        "rating": 3.1718,
+        "won": false
+      },
+      {
+        "date": "28-7-2026",
+        "rating": 3.3242,
+        "won": true
+      },
+      {
+        "date": "30-7-2026",
+        "rating": 3.1667,
+        "won": true
+      },
+      {
+        "date": "30-7-2026",
+        "rating": 3.1612,
+        "won": false
+      },
+      {
+        "date": "30-7-2026",
+        "rating": 3.232,
+        "won": true
+      },
+      {
+        "date": "2-8-2026",
+        "rating": 3.1282,
+        "won": false
+      },
+      {
+        "date": "5-8-2026",
+        "rating": 3.2244,
+        "won": false
+      },
+      {
+        "date": "27-8-2026",
+        "rating": 3.2268,
+        "won": true
+      },
+      {
+        "date": "28-8-2026",
+        "rating": 3.1236,
+        "won": true
+      }
+    ]
+  },
   "Davide Dijkstra": {
     "singles": [
       {
