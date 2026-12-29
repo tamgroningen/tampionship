@@ -139,7 +139,7 @@
   "Lars Boschman": {
     "Ronde 2|Ronde 2": 5.0282,
     "Ronde 1|Ronde 1": 4.7575,
-    "Ronde 3|Ronde 3": 4.4495,
+    "Ronde 3|Ronde 3": 4.6792,
     "HD1|Ronde 2": 4.2421,
     "HD1|Ronde 1": 4.2895
   },
@@ -508,9 +508,7 @@
     "DE1|Ronde 2": 3.8302,
     "Ronde van 16|Ronde van 16": 3.6667,
     "Ronde 3|Ronde 3": 4.1469,
-    "Ronde 1|Ronde 1": 3.9079,
-    "Ronde 2|Ronde 2": 3.8028,
-    "DD2|Ronde 2": 3.9191
+    "Ronde 1|Ronde 1": 3.9079
   },
   "Annick Verhaar": {
     "DE2|Ronde 1": 2.4285,
@@ -746,21 +744,12 @@
     "DE3|Ronde 3": 3.9785
   },
   "Amber Nass": {
-    "DD2|Ronde 3": 4.2693,
-    "DE4|Ronde 3": 5.3676
+    "DD2|Ronde 3": 4.2693
   },
   "Sophie van Tol": {
     "DD2|Ronde 3": 3.9228,
     "DD2|Ronde 1": 4.0331,
-    "Ronde 3|Ronde 3": 3.8612,
-    "DE4|Ronde 7": 4.8445,
-    "DE4|Ronde 4": 4.8823,
-    "DE4|Ronde 3": 4.8823,
-    "Ronde 2|Ronde 2": 3.7882,
-    "DD2|": 3.8421,
-    "DD2|Ronde 6": 3.7432,
-    "DD2|Ronde 5": 3.8441,
-    "DD2|Ronde 2": 4.0091
+    "Ronde 3|Ronde 3": 3.8612
   },
   "Igor Straatsma": {
     "GD1|Ronde 1": 1.1191,
@@ -2384,8 +2373,7 @@
     "DE1|Ronde 3": 2.4604
   },
   "Leonie Guijt": {
-    "DE4|": 2.6424,
-    "DD2|": 1.6673
+    "DE4|": 2.6424
   },
   "Magaly van Amerom": {
     "DE2|Ronde 3": 6.7158,
@@ -2398,7 +2386,7 @@
   },
   "Tijmen Kremer": {
     "Ronde 1|Ronde 1": 3.5705,
-    "Ronde 2|Ronde 2": 3.4588,
+    "Ronde 2|Ronde 2": 3.5234,
     "Finale|": 3.3293,
     "Ronde van 16|Ronde van 16": 3.4882,
     "HD2|Ronde 2": 3.3605,
@@ -2408,13 +2396,12 @@
     "Ronde 1|Ronde 1": 4.1684,
     "Ronde 3|Ronde 3": 4.3594,
     "DE4|Ronde 2": 4.9442,
-    "Ronde 2|Ronde 2": 3.9629,
-    "DD2|Ronde 2": 4.5203
+    "Ronde 2|Ronde 2": 3.9629
   },
   "Jildou Anna Boersma": {
-    "Ronde 3|Ronde 3": 3.8585,
+    "Ronde 3|Ronde 3": 3.6675,
     "DD1|Ronde 2": 3.5783,
-    "Ronde 2|Ronde 2": 3.7292,
+    "Ronde 2|Ronde 2": 3.4347,
     "DD1|Ronde 7": 3.4631,
     "DD1|Ronde 5": 3.4811,
     "DD1|Ronde 3": 3.6438,
@@ -2432,33 +2419,23 @@
     "Ronde 3|Ronde 3": 3.9371,
     "GD2|Ronde 2": 3.3436,
     "GD1|Ronde 1": 3.2594,
-    "Ronde van 16|Ronde van 16": 3.122,
+    "Ronde van 16|Ronde van 16": 3.745,
     "HD1|Ronde 6": 3.35,
     "HD1|Ronde 2": 3.1999,
     "HD1|Ronde 1": 3.3559,
-    "Halve finale|": 3.0278,
+    "Halve finale|": 3.948,
     "Ronde 2|Ronde 2": 3.8078,
     "GD1|Ronde 6": 3.3301,
     "GD2|Ronde 5": 3.3699,
     "HD1|Ronde 4": 3.5536,
     "HD1|Ronde 7": 3.3927,
     "HD1|Ronde 3": 3.473,
-    "GD1|Ronde 4": 3.5982,
-    "Kwartfinale|": 3.1055,
-    "HE2|Ronde 5": 3.7296,
-    "HE2|Ronde 3": 3.8016,
-    "HE1|Ronde 1": 3.645,
-    "Ronde van 32|Ronde van 32": 3.5631
+    "GD1|Ronde 4": 3.5982
   },
   "Diede Hoekstra": {
     "DD1|Ronde 7": 3.4228,
     "DD2|Ronde 4": 3.567,
-    "Ronde 3|Ronde 3": 3.5348,
-    "Ronde 2|Ronde 2": 3.4618,
-    "DD2|": 3.5157,
-    "DD2|Ronde 6": 3.4637,
-    "DD2|Ronde 5": 3.5646,
-    "DD2|Ronde 2": 3.6533
+    "Ronde 3|Ronde 3": 3.5348
   },
   "Tessa Hanken": {
     "DD1|Ronde 7": 3.1197,
@@ -2861,7 +2838,7 @@
     "HE4|Ronde 5": 3.0821
   },
   "Ben van Donselaar": {
-    "Kwartfinale|": 3.1761,
+    "Kwartfinale|": 2.794,
     "Ronde van 16|Ronde van 16": 3.7303,
     "Halve finale|": 2.3282
   },
@@ -2891,7 +2868,7 @@
   "Jan-Pieter Veenboer": {
     "Ronde 2|Ronde 2": 2.9383,
     "Kwartfinale|": 2.3828,
-    "Halve finale|": 2.5893,
+    "Halve finale|": 3.2812,
     "HE3|Ronde 6": 2.8584
   },
   "Gijs Wobbes": {
@@ -3216,8 +3193,7 @@
   "Ramir van Driel": {
     "Halve finale|": 4.9765,
     "Ronde 3|Ronde 3": 4.7671,
-    "Ronde van 16|Ronde van 16": 4.2525,
-    "Kwartfinale|": 5.0386
+    "Ronde van 16|Ronde van 16": 4.2525
   },
   "Kirill Tverdochlebov": {
     "Kwartfinale|": 1.45,
@@ -3320,8 +3296,7 @@
     "GD1|Ronde 6": 1.9036
   },
   "Thecla Gieles": {
-    "DE2|Ronde 6": 4.7155,
-    "DD2|Ronde 6": 3.9652
+    "DE2|Ronde 6": 4.7155
   },
   "Denise Oorlog": {
     "DE1|Ronde 5": 5.0729,
@@ -3329,8 +3304,7 @@
     "Ronde 2|Ronde 2": 4.5463
   },
   "Celeste Bijleveld": {
-    "DE4|Ronde 5": 5.361,
-    "DD2|Ronde 5": 5.0474
+    "DE4|Ronde 5": 5.361
   },
   "Eva Bouwmeester": {
     "DE1|Ronde 3": 4.3941,
@@ -3747,8 +3721,7 @@
   },
   "Tijl Forger": {
     "Ronde 1|Ronde 1": 3.677,
-    "Ronde 2|Ronde 2": 3.6242,
-    "Kwartfinale|": 3.7043
+    "Ronde 2|Ronde 2": 3.6242
   },
   "Rick Oostveen": {
     "Ronde 2|Ronde 2": 3.4184
@@ -3809,7 +3782,7 @@
     "HE3|Ronde 3": 3.6457,
     "HE3|Ronde 1": 3.5462,
     "Kwartfinale|": 4.4341,
-    "Ronde van 16|Ronde van 16": 4.242,
+    "Ronde van 16|Ronde van 16": 3.5491,
     "Ronde van 32|Ronde van 32": 3.5418,
     "Ronde 1|Ronde 1": 3.6485,
     "Ronde 3|Ronde 3": 3.5827,
@@ -3943,7 +3916,7 @@
     "Kwartfinale|": 5.1642
   },
   "Maurits Tukker": {
-    "Ronde van 16|Ronde van 16": 3.9485,
+    "Ronde van 16|Ronde van 16": 2.8215,
     "Kwartfinale|": 3.7564,
     "Ronde van 32|Ronde van 32": 2.8754
   },
@@ -3972,7 +3945,6 @@
   "David van Kooten": {
     "GD2|Ronde 1": 4.6377,
     "HD1|Ronde 1": 4.5412,
-    "HE1|Ronde 1": 3.7986,
     "Ronde van 16|Ronde van 16": 3.7423
   },
   "Marit Ariaans": {
@@ -4031,8 +4003,7 @@
     "GD2|Ronde 6": 2.9634
   },
   "Maxine Palmen": {
-    "DE2|Ronde 5": 3.5968,
-    "DD2|Ronde 5": 2.904
+    "DE2|Ronde 5": 3.5968
   },
   "Moon Grosfeld": {
     "DE1|Ronde 4": 3.3646
@@ -4612,8 +4583,7 @@
     "Ronde 1|Ronde 1": 2.8195
   },
   "Keano Collins": {
-    "Halve finale|": 4.1524,
-    "Ronde van 16|Ronde van 16": 3.4274
+    "Halve finale|": 4.1524
   },
   "Luc Nuijten": {
     "Ronde 3|Ronde 3": 3.142,
@@ -4692,8 +4662,7 @@
     "DE2|Ronde 2": 5.7018
   },
   "Siemon Visser": {
-    "GD2|Ronde 5": 4.9191,
-    "HE2|Ronde 5": 4.9414
+    "GD2|Ronde 5": 4.9191
   },
   "Martijn de Vos": {
     "Kwartfinale|": 3.617,
@@ -4733,8 +4702,7 @@
     "HD1|Ronde 7": 3.5709
   },
   "Lucas van der Weiden": {
-    "HD1|Ronde 3": 3.8717,
-    "HE2|Ronde 3": 4.3697
+    "HD1|Ronde 3": 3.8717
   },
   "Mick Altena": {
     "HE1|Ronde 6": 7.9976,
@@ -5141,8 +5109,7 @@
     "DE3|": 2.805
   },
   "Cathelijne Schaafsma": {
-    "DD2|Ronde 4": 6.4458,
-    "DE4|Ronde 4": 5.8898
+    "DD2|Ronde 4": 6.4458
   },
   "Chaja Joosten-Asscher": {
     "DE2|Ronde 6": 5.4229,
@@ -6157,8 +6124,7 @@
     "HE3|Ronde 5": 2.1659,
     "HD1|Ronde 5": 2.4481,
     "HE4|Ronde 6": 1.9895,
-    "HD1|Ronde 4": 2.2383,
-    "Kwartfinale|": 2.8176
+    "HD1|Ronde 4": 2.2383
   },
   "Roderik Bratianu": {
     "HE1|Ronde 2": 1.8257,
@@ -6940,76 +6906,6 @@
   },
   "Hilde ten Berge": {
     "Ronde 3|Ronde 3": 4.9769
-  },
-  "Julia Tuhusula": {
-    "DE4|Ronde 7": 4.8773
-  },
-  "Ingrid Kruit": {
-    "DD2|": 3.1089
-  },
-  "Elena Caspers": {
-    "DD2|Ronde 6": 4.9772
-  },
-  "Jesse Fürrer": {
-    "Kwartfinale|": 3.8192
-  },
-  "Lars Ankerman": {
-    "Ronde van 32|Ronde van 32": 3.0932,
-    "Halve finale|": 2.5767
-  },
-  "Jacco van der Putten": {
-    "Halve finale|": 2.0876
-  },
-  "Indya Nespor": {
-    "Halve finale|": 2.5256
-  },
-  "Suus Stalenhoef": {
-    "Halve finale|": 3.0748,
-    "Kwartfinale|": 3.3676
-  },
-  "Jasper Adegeest": {
-    "Kwartfinale|": 4.1846
-  },
-  "Leonie Schrijver": {
-    "Kwartfinale|": 3.9798
-  },
-  "Cas van Haaren": {
-    "Kwartfinale|": 2.8477
-  },
-  "Tommie van Gruijthuijsen": {
-    "Kwartfinale|": 2.9069
-  },
-  "Gabriel Van Ruitenbeek": {
-    "Kwartfinale|": 2.703
-  },
-  "Job Koning": {
-    "Kwartfinale|": 4.9152
-  },
-  "Mats Diehl": {
-    "Kwartfinale|": 4.1881
-  },
-  "Brian Kramer": {
-    "Kwartfinale|": 4.3203
-  },
-  "Floris de Leeuw": {
-    "Halve finale|": 2.1718,
-    "Kwartfinale|": 2.2495,
-    "Ronde van 16|Ronde van 16": 2.266
-  },
-  "Thomas Geukemeijer": {
-    "Halve finale|": 2.9996
-  },
-  "Stan den Braber": {
-    "Kwartfinale|": 3.8215
-  },
-  "Tom van Valkenburg": {
-    "Kwartfinale|": 2.4592
-  },
-  "Boris Beckx": {
-    "Ronde van 16|Ronde van 16": 3.7836
-  },
-  "Kendall Rombouts": {
-    "Ronde van 16|Ronde van 16": 4.3384
   },
   "Reinier Reitsma": {
     "HE1|Ronde 3": 5.4664

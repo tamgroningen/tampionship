@@ -11106,8 +11106,8 @@
           ],
           "won": true,
           "ratings": [
-            3.6533,
-            4.0091
+            null,
+            null
           ]
         },
         "away": {
@@ -11118,8 +11118,8 @@
           ],
           "won": false,
           "ratings": [
-            3.9191,
-            4.5203
+            null,
+            null
           ]
         },
         "sets": [
@@ -11260,7 +11260,7 @@
           ],
           "won": false,
           "ratings": [
-            5.3676
+            null
           ]
         },
         "away": {
@@ -11270,7 +11270,7 @@
           ],
           "won": true,
           "ratings": [
-            4.8823
+            null
           ]
         },
         "sets": [
@@ -11483,7 +11483,7 @@
           ],
           "won": true,
           "ratings": [
-            4.8823
+            null
           ]
         },
         "away": {
@@ -11493,7 +11493,7 @@
           ],
           "won": false,
           "ratings": [
-            5.8898
+            null
           ]
         },
         "sets": [
@@ -11783,8 +11783,8 @@
           ],
           "won": true,
           "ratings": [
-            3.5646,
-            3.8441
+            null,
+            null
           ]
         },
         "away": {
@@ -11795,8 +11795,8 @@
           ],
           "won": false,
           "ratings": [
-            5.0474,
-            2.904
+            null,
+            null
           ]
         },
         "sets": [
@@ -11993,8 +11993,8 @@
           ],
           "won": false,
           "ratings": [
-            3.9652,
-            4.9772
+            null,
+            null
           ]
         },
         "away": {
@@ -12005,8 +12005,8 @@
           ],
           "won": true,
           "ratings": [
-            3.4637,
-            3.7432
+            null,
+            null
           ]
         },
         "sets": [
@@ -12143,7 +12143,7 @@
           ],
           "won": false,
           "ratings": [
-            4.8445
+            null
           ]
         },
         "away": {
@@ -12153,7 +12153,7 @@
           ],
           "won": true,
           "ratings": [
-            4.8773
+            null
           ]
         },
         "sets": [
@@ -12655,8 +12655,8 @@
           ],
           "won": false,
           "ratings": [
-            3.6533,
-            4.0091
+            null,
+            null
           ]
         },
         "sets": [
@@ -26413,7 +26413,7 @@
           ],
           "won": true,
           "ratings": [
-            3.7986
+            null
           ]
         },
         "away": {
@@ -26423,7 +26423,7 @@
           ],
           "won": false,
           "ratings": [
-            3.645
+            null
           ]
         },
         "sets": [
@@ -27065,7 +27065,7 @@
           ],
           "won": false,
           "ratings": [
-            4.3697
+            null
           ]
         },
         "away": {
@@ -27075,7 +27075,7 @@
           ],
           "won": true,
           "ratings": [
-            3.8016
+            null
           ]
         },
         "sets": [
@@ -27658,7 +27658,7 @@
           ],
           "won": false,
           "ratings": [
-            4.9414
+            null
           ]
         },
         "away": {
@@ -27668,7 +27668,7 @@
           ],
           "won": true,
           "ratings": [
-            3.7296
+            null
           ]
         },
         "sets": [
